@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSEMNOVA – L’Art du Msemen Gourmand | Casablanca</title>
+<meta name="description" content="MSEMNOVA, restaurant concept réinventant le msemen marocain, au Maarif, Casablanca. 36 couverts et terrasse.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a href="#accueil" class="brand">MSEM<span>NOVA</span></a>
+  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  <nav id="links">
+    <a href="#concept">Concept</a><a href="#menu">Menu</a><a href="#formules">Formules</a>
+    <a href="#galerie">Galerie</a><a href="#contact">Contact</a>
+    <a href="#reservation" class="btn small">Réserver</a>
+  </nav>
+</header>
+
+<section class="hero" id="accueil">
+  <div class="hero-in">
+    <img class="logo" src="images/logo.jpg" alt="Logo MSEMNOVA">
+    <p class="eyebrow">Maarif · Casablanca</p>
+    <h1>Le msemen marocain,<br><em>réinventé.</em></h1>
+    <p class="lead">Salés, sucrés et brunchs préparés devant vous, dans un lieu chaleureux de 36 couverts avec terrasse.</p>
+    <div class="cta"><a href="#menu" class="btn">Découvrir le menu</a><a href="#reservation" class="btn ghost">Réserver une table</a></div>
+  </div>
+  <a href="#concept" class="scroll" aria-label="Défiler">↓</a>
+</section>
+
+<section id="concept" class="sec">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="eyebrow">Le concept</p>
+      <h2>Une tradition, mille variétés</h2>
+      <p>MSEMNOVA réinvente le msemen, crêpe feuilletée emblématique du Maroc, en variétés salées et sucrées : du classique Omelette &amp; Fromage au Dubaï Pistache, en passant par le Khlii &amp; Œuf.</p>
+      <p>L’atelier msemen, avec cuisson visible, est au cœur du restaurant : on y voit le feuilletage, la plancha et la dorure du msemen servi chaud.</p>
+      <ul class="stats">
+        <li><b>36</b>couverts</li><li><b>24</b>en salle</li><li><b>12</b>en terrasse</li><li><b>13+8</b>msemen salés / sucrés</li>
+      </ul>
+    </div>
+    <figure class="reveal plan">
+      <img src="images/plan-2d.jpg" alt="Plan d’aménagement 2D du restaurant MSEMNOVA" loading="lazy">
+      <figcaption>Plan d’aménagement du projet · 142 m² · 18 m × 10 m</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="menu" class="sec alt">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">La carte</p><h2>Notre menu</h2></div>
+    <div class="filters reveal" id="filters"></div>
+    <div id="menuList"></div>
+  </div>
+</section>
+
+<section id="formules" class="sec">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">Nos brunchs</p><h2>Les formules</h2></div>
+    <div class="cards" id="brunchs"></div>
+  </div>
+</section>
+
+<section id="galerie" class="sec alt">
+  <div class="wrap">
+    <div class="head reveal"><p class="eyebrow">L’ambiance</p><h2>Galerie</h2></div>
+    <div class="gallery" id="gallery"></div>
+    <p class="note">Les photographies réelles seront ajoutées dans <code>images/galerie-1.jpg</code> à <code>galerie-6.jpg</code>.</p>
+  </div>
+</section>
+
+<section id="reservation" class="sec">
+  <div class="wrap narrow">
+    <div class="head reveal"><p class="eyebrow">Réservation</p><h2>Réserver une table</h2></div>
+    <form id="resaForm" class="form reveal" novalidate>
+      <label>Nom complet<input name="nom" required autocomplete="name"></label>
+      <label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+      <label>Date<input name="date" id="date" type="date" required></label>
+      <label>Heure<input name="heure" type="time" required></label>
+      <label>Personnes<select name="pers" id="pers"></select></label>
+      <label>Espace<select name="zone"><option>Salle intérieure</option><option>Terrasse</option></select></label>
+      <label class="full">Message (facultatif)<textarea name="msg" rows="3"></textarea></label>
+      <button class="btn full" type="submit">Confirmer la réservation</button>
+      <p class="note full">Mode démonstration : aucune donnée n’est envoyée ni enregistrée.</p>
+    </form>
+  </div>
+</section>
+
+<section id="contact" class="sec alt">
+  <div class="wrap two">
+    <div class="reveal">
+      <p class="eyebrow">Nous trouver</p><h2>Contact &amp; horaires</h2>
+      <ul class="info">
+        <li><span>Adresse</span>Maarif, Casablanca <small>(adresse exacte à préciser)</small></li>
+        <li><span>Téléphone</span><a href="tel:0781070864">07 81 07 08 64</a></li>
+        <li><span>E-mail</span><a href="mailto:msemnova7@gmail.com">msemnova7@gmail.com</a></li>
+        <li><span>Horaires</span>À compléter</li>
+      </ul>
+      <div class="social">
+        <a href="https://www.facebook.com/profile.php?id=61596786189170" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.instagram.com/msemnova?dmpr=d2h0czY3d2ZqNG83" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="reveal mapbox"><div><b>Maarif</b><br>Casablanca, Maroc<br><small>Carte à intégrer avec l’adresse définitive</small></div></div>
+  </div>
+</section>
+
+<footer><img src="images/logo.jpg" alt="" class="flogo"><p>© 2026 MSEMNOVA · L’Art du Msemen Gourmand · Projet de fin d’études</p></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="box"><div class="check">✓</div><h3>Réservation reçue</h3><p id="modalTxt"></p><p class="note">Confirmation de démonstration : aucune réservation réelle n’a été enregistrée.</p><button class="btn" id="closeModal">Fermer</button></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
